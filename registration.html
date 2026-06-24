@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register for Exam</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="topbar">
+        <div class="brand">Student Portal</div>
+        <nav class="topnav">
+          <a href="index.html">Home</a>
+          <a href="login.html">Login</a>
+        </nav>
+      </header>
+
+      <main class="content">
+        <div class="form-wrap">
+          <h2>Register for Exam</h2>
+          <form>
+            <label for="name">Student Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required />
+
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Enter your email" required />
+
+            <label for="course">Course</label>
+            <select id="course">
+              <option>Computer Science</option>
+              <option>Electronics</option>
+              <option>Business</option>
+            </select>
+
+            <label for="exam">Exam Type</label>
+            <select id="exam">
+              <option>Mid Semester</option>
+              <option>Final Semester</option>
+              <option>Supplementary</option>
+            </select>
+
+            <button type="submit">Submit Registration</button>
+          </form>
+        </div>
+      </main>
+
+      <footer class="footer">
+        <p>All rights reserved</p>
+      </footer>
+    </div>
+  </body>
+</html>
